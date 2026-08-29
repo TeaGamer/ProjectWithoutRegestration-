@@ -1,0 +1,137 @@
+PROGRAM STUDIÓW — INFORMATYKA
+Wydział Informatyki i Telekomunikacji
+
+=========================================
+SEMESTR 1
+=========================================
+
+Przedmiot: Algorytmy i Struktury Danych
+Kod: INF-101
+Wykładowca: dr hab. Jan Kowalski
+Konsultacje: wtorek 14:00–16:00, pokój 203
+Godz.: 30W + 30L | ECTS: 6
+Zaliczenie: egzamin pisemny + projekt laboratoryjny
+
+Sylabus:
+- Złożoność obliczeniowa (O-notacja)
+- Struktury liniowe: tablice, listy, stosy, kolejki
+- Drzewa binarne i AVL
+- Algorytmy sortowania: quicksort, mergesort, heapsort
+- Algorytmy wyszukiwania, grafy i BFS/DFS
+
+---
+
+Przedmiot: Matematyka Dyskretna
+Kod: INF-102
+Wykładowca: prof. dr hab. Anna Nowak
+Konsultacje: czwartek 10:00–12:00, pokój 105
+Godz.: 30W + 15L | ECTS: 5
+Zaliczenie: egzamin pisemny
+
+Sylabus:
+- Logika matematyczna i rachunek zdań
+- Teoria zbiorów i relacje
+- Kombinatoryka i zliczanie
+- Teoria grafów
+- Indukcja matematyczna i rekurencja
+
+=========================================
+SEMESTR 2
+=========================================
+
+Przedmiot: Programowanie Obiektowe
+Kod: INF-201
+Wykładowca: dr Marek Wiśniewski
+Konsultacje: poniedziałek 12:00–14:00, pokój 301
+Godz.: 15W + 45L | ECTS: 5
+Zaliczenie: projekt + kolokwium
+
+Sylabus:
+- Klasy, obiekty, enkapsulacja (Python i Java)
+- Dziedziczenie i polimorfizm
+- Wzorce projektowe: Singleton, Factory, Observer
+- Testowanie jednostkowe (unittest, JUnit)
+
+---
+
+Przedmiot: Bazy Danych
+Kod: INF-202
+Wykładowca: dr hab. Piotr Zielinski
+Konsultacje: środa 16:00–18:00, pokój 202
+Godz.: 30W + 30L | ECTS: 6
+Zaliczenie: egzamin pisemny + projekt
+
+Sylabus:
+- Model relacyjny i normalizacja (1NF–3NF)
+- SQL: DDL, DML, DCL, TCL
+- Transakcje i poziomy izolacji
+- Bazy NoSQL: MongoDB, Redis
+
+---
+
+Przedmiot: Sieci Komputerowe
+Kod: INF-203
+Wykładowca: dr Katarzyna Lewandowska
+Konsultacje: piątek 10:00–12:00, pokój 401
+Godz.: 30W + 30L | ECTS: 5
+Zaliczenie: egzamin + laboratorium
+
+Sylabus:
+- Model OSI i TCP/IP
+- Protokoły: HTTP, DNS, DHCP, FTP
+- Routing i przełączanie
+- Bezpieczeństwo sieci i firewalle
+
+=========================================
+SEMESTR 3
+=========================================
+
+Przedmiot: Uczenie Maszynowe
+Kod: INF-301
+Wykładowca: prof. dr hab. Tomasz Wójcik
+Konsultacje: wtorek 10:00–12:00, pokój 501
+Godz.: 30W + 30L | ECTS: 6
+Zaliczenie: projekt + egzamin
+
+Sylabus:
+- Regresja liniowa i logistyczna
+- Drzewa decyzyjne i lasy losowe
+- Sieci neuronowe i głębokie uczenie
+- Ocena modeli: cross-validation, metryki
+
+---
+
+Przedmiot: Inżynieria Oprogramowania
+Kod: INF-302
+Wykładowca: dr Agnieszka Kowalczyk
+Konsultacje: środa 14:00–16:00, pokój 302
+Godz.: 30W + 30L | ECTS: 5
+Zaliczenie: projekt grupowy
+
+Sylabus:
+- Metodyki Agile (Scrum, Kanban)
+- Analiza wymagań i UML
+- Testowanie: jednostkowe, integracyjne, systemowe
+- CI/CD i DevOps
+
+=========================================
+TERMINY EGZAMINÓW — SESJA LETNIA 2026
+=========================================
+
+Algorytmy i Struktury Danych  : 18 czerwca 2026, godz. 10:00, sala A-101
+Matematyka Dyskretna           : 20 czerwca 2026, godz. 12:00, sala B-201
+Bazy Danych                    : 23 czerwca 2026, godz. 10:00, sala A-205
+Sieci Komputerowe              : 25 czerwca 2026, godz. 14:00, sala C-301
+Uczenie Maszynowe              : 27 czerwca 2026, godz. 10:00, sala A-101
+
+=========================================
+REGULAMIN STUDIÓW
+=========================================
+
+1. Obecność na zajęciach: wymagane min. 75% frekwencji.
+2. Nieobecność na egzaminie bez usprawiedliwienia = ocena 2,0.
+3. Projekt zaliczeniowy należy złożyć najpóźniej 7 dni przed końcem semestru.
+4. Studentowi przysługują 2 terminy poprawkowe dla każdego przedmiotu.
+5. Skala ocen: 5.0, 4.5, 4.0, 3.5, 3.0, 2.0.
+6. Odwołania od ocen składa się w ciągu 7 dni od ogłoszenia wyników.
+7. Kontakt z dziekanatem: dziekanat@uczelnia.pl, tel. +48 22 123 45 67.

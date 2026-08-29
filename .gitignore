@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Середовище
+.env
+.env.*
+!.env.example
+
+# FAISS індекс (генерується через ingest.py)
+backend/data/faiss_index/
+
+# Node.js
+node_modules/
+.next/
+frontend/.next/
+frontend/node_modules/
+
+# Логи
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
